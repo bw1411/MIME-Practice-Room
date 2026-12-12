@@ -168,3 +168,30 @@ footer svg.site-icon,footer svg.site-icon>use{color:#e6c580;stroke:#e6c580}
   .site-home .developer-photo>img{display:block;width:100%;max-width:360px;height:auto;border-radius:12px}
   .site-home .developer-layout>.developer-actions{margin-top:0}
 }
+
+@media screen {
+  .site-home > header {
+    background: radial-gradient(ellipse at 75% 46%, #082751 0%, #061e40 54%, #051b38 100%);
+  }
+  .site-home .home-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+    align-items: center;
+    gap: clamp(10px, 1.3vw, 22px);
+  }
+  .site-home .home-hero-copy h1 { font-size: clamp(2.6rem, 5.15vw, 4.65rem); }
+  .site-home .home-hero-copy > :last-child { margin-bottom: 0; }
+  .site-home .home-hero-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%),
+                linear-gradient(to bottom, transparent 0%, #000 8%, #000 91%, transparent 100%);
+    mask-composite: intersect;
+  }
+}
+@media screen and (max-width: 900px) {
+  .site-home .home-hero { grid-template-columns: minmax(0, 1fr); }
+  .site-home .home-hero-art { width: min(100%, 680px); justify-self: center; }
+}
+@media print { .site-home .home-hero-art { display: none; } }
