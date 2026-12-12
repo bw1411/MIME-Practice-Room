@@ -62,3 +62,17 @@ summary:focus-visible,button:focus-visible{outline:3px solid #b77b00;outline-off
 svg.site-icon,svg.site-icon>use{color:#98733b;stroke:#98733b;fill:none}
 footer svg.site-icon,footer svg.site-icon>use{color:#e6c580;stroke:#e6c580}
 @media print{footer svg.site-icon,footer svg.site-icon>use{color:#172e43!important;stroke:#172e43!important}}
+
+/* Wider desktop layout, with comfortable reading measures. */
+@media screen {
+  main{width:100%;max-width:1280px}
+  header,footer{padding-inline:max(24px,calc((100% - 1232px)/2))}
+  footer .footer-inner{max-width:1232px}
+  footer .footer-grid{max-width:900px}
+  .site-about .biography{max-width:900px}
+  main>section>p,.project-panel-body>p,.concept>p,.journey-era>p,.stage>p{max-width:85ch}
+  .site-project .project-panel figure img,.site-project .project-panel figure>svg{max-width:520px}
+}
+@media screen and (max-width:600px){
+  header,footer{padding-inline:20px}
+}
