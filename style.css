@@ -154,3 +154,17 @@ footer svg.site-icon,footer svg.site-icon>use{color:#e6c580;stroke:#e6c580}
   .site-project .project-controls[hidden]{display:none}
   .site-installation .stage ol{padding-left:22px}
 }
+
+/* Align the homepage portrait with the biography, not the action buttons. */
+@media screen and (min-width:651px){
+  .site-home .developer-layout{grid-template-areas:"portrait biography" ". actions";column-gap:clamp(24px,3vw,36px);row-gap:20px;align-items:stretch}
+  .site-home .developer-photo{grid-area:portrait;position:relative;min-height:0;overflow:hidden;border-radius:12px}
+  .site-home .developer-photo>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:12px}
+  .site-home .developer-copy{grid-area:biography}
+  .site-home .developer-copy>p:last-child{margin-bottom:0}
+  .site-home .developer-layout>.developer-actions{grid-area:actions;margin-top:0;width:100%;align-self:start}
+}
+@media screen and (max-width:650px){
+  .site-home .developer-photo>img{display:block;width:100%;max-width:360px;height:auto;border-radius:12px}
+  .site-home .developer-layout>.developer-actions{margin-top:0}
+}
