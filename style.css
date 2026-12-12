@@ -57,3 +57,8 @@ summary:focus-visible,button:focus-visible{outline:3px solid #b77b00;outline-off
 @media(max-width:800px){#practice>.grid,#start>.grid,#ethics>.grid,#project>.grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){body{font-size:16px}header,footer{padding-inline:20px}main{padding-inline:20px}header nav{gap:10px 18px}#concept-2 .grid{grid-template-columns:minmax(0,1fr)}footer .footer-grid{gap:8px;font-size:.82rem}footer .footer-grid .site-icon{width:30px;height:30px}footer .footer-grid>div{gap:8px}.download{padding:20px}}
 @media print{footer .footer-grid .site-icon{color:black!important;stroke:currentColor!important}header nav{display:none!important}}
+
+/* Explicit icon colors, independent of inherited SVG currentColor. */
+svg.site-icon,svg.site-icon>use{color:#98733b;stroke:#98733b;fill:none}
+footer svg.site-icon,footer svg.site-icon>use{color:#e6c580;stroke:#e6c580}
+@media print{footer svg.site-icon,footer svg.site-icon>use{color:#172e43!important;stroke:#172e43!important}}
