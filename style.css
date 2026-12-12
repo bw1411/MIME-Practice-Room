@@ -10,3 +10,50 @@ html{scroll-behavior:smooth}nav{display:flex;flex-wrap:wrap;gap:12px 20px}nav a{
 
 /* Development journey */
 #versions .journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#versions .journey-grid h3{margin:.5rem 0}#versions .journey-grid p{margin:.5rem 0}#versions .journey-link{text-align:center;margin-top:24px}.journey-timeline{border-left:2px solid #c9b58c;margin-left:16px;padding-left:30px}.journey-era{position:relative;margin-bottom:32px}.journey-marker{position:absolute;left:-47px;top:0;width:32px;height:32px;border-radius:50%;background:#172e43;color:white;display:grid;place-items:center;font-size:.8rem;font-weight:700}.journey-era h3{margin:.4rem 0}.journey-date{display:block;color:#76551d;font-size:.8rem;font-weight:600;margin-bottom:4px}.journey-era summary:focus-visible{outline:3px solid #b77b00;outline-offset:4px}.journey-era details p{margin-bottom:0}@media(max-width:600px){#versions .journey-grid{grid-template-columns:minmax(0,1fr)}.journey-timeline{padding-left:20px}.journey-marker{left:-37px}}
+
+/* Site-wide visual system. Local SVG symbols from Lucide 0.456.0. */
+:root{--navy:#172e43;--gold:#98733b;--gold-light:#e6c580;--cream:#faf7ef;--line:#d8d1c3}
+header,footer{padding-inline:max(24px,calc((100% - 952px)/2))}
+header{padding-block:clamp(2rem,5vw,3.5rem)}
+header h2{max-width:850px;line-height:1.35}
+header h1{overflow-wrap:anywhere}
+header nav{border-top:1px solid #50667a;padding-top:18px;gap:12px 22px}
+header nav a{text-decoration-thickness:1px;text-underline-offset:4px}
+header nav a:hover,header nav a[aria-current="page"]{color:var(--gold-light)}
+main{padding-top:clamp(24px,4vw,44px);padding-bottom:clamp(24px,4vw,44px)}
+main>section{margin-bottom:clamp(32px,5vw,48px)}
+main>section:last-child{margin-bottom:0}
+h2,h3{overflow-wrap:anywhere}
+h2{margin-top:0;margin-bottom:.8em}
+.tile{min-width:0;padding:clamp(18px,2.4vw,24px)}
+.tile>h3{margin:.8rem 0 .65rem}
+.tile>p:last-child{margin-bottom:0}
+.grid{align-items:stretch}
+#practice>.grid,#start>.grid,#ethics>.grid,#project>.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#concept-2 .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#concept-2 .grid>.tile{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.site-icon{width:36px;height:36px;display:block;color:var(--gold);flex:none;overflow:visible}
+.tile>.site-icon{margin:0 0 12px}
+.concept>.site-icon{float:none;margin:0 0 12px}
+.site-installation .check>.site-icon,.site-installation .stage summary>.site-icon{display:inline-block;width:28px;height:28px;vertical-align:middle;margin:0 8px 0 0;flex:none}
+.site-installation .check{align-items:center;gap:10px}
+.site-installation .check input{margin-top:0}
+.site-installation .check>.site-icon{margin-right:0}
+footer{text-align:center;padding-block:clamp(28px,4vw,42px)}
+footer .footer-inner{width:100%;max-width:952px;margin-inline:auto;text-align:center}
+footer .footer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:700px;margin:0 auto}
+footer .footer-grid>div{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;min-width:0;font-weight:600;line-height:1.35}
+footer .footer-grid .site-icon{display:block;float:none;width:36px;height:36px;margin:0;color:var(--gold-light);stroke:currentColor}
+footer .footer-inner hr{border:0;border-top:1px solid #50667a;margin:26px 0}
+footer h2{margin:0 0 12px}
+footer p{margin:8px 0 0}
+footer p:last-child{margin-bottom:0}
+summary{line-height:1.5}
+summary:focus-visible,button:focus-visible{outline:3px solid #b77b00;outline-offset:4px}
+.button{text-align:center;line-height:1.4;max-width:100%;overflow-wrap:anywhere}
+.journey-era details{margin:12px 0}
+#versions .journey-grid>.tile>.site-icon{margin-bottom:12px}
+.site-about .cello{margin-inline:0}
+@media(max-width:800px){#practice>.grid,#start>.grid,#ethics>.grid,#project>.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:16px}header,footer{padding-inline:20px}main{padding-inline:20px}header nav{gap:10px 18px}#concept-2 .grid{grid-template-columns:minmax(0,1fr)}footer .footer-grid{gap:8px;font-size:.82rem}footer .footer-grid .site-icon{width:30px;height:30px}footer .footer-grid>div{gap:8px}.download{padding:20px}}
+@media print{footer .footer-grid .site-icon{color:black!important;stroke:currentColor!important}header nav{display:none!important}}
