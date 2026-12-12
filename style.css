@@ -104,7 +104,7 @@ footer svg.site-icon,footer svg.site-icon>use{color:#e6c580;stroke:#e6c580}
   .developer-actions{grid-template-columns:repeat(2,minmax(0,1fr));max-width:740px;margin-top:20px}
   main .actions>.button,main .actions>button.print,.developer-actions>.button{width:100%;height:100%;min-width:0}
   .site-project .project-controls>button{min-width:180px;font-size:.9rem}
-  .site-home .developer-layout{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(24px,3vw,36px);align-items:start;margin-top:16px}
+  .site-home .developer-layout{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:clamp(24px,3vw,36px);align-items:start;margin-top:16px}
   .site-home .developer-layout>img{display:block;width:100%;height:auto;margin:0;border-radius:12px}
   .developer-copy{min-width:0}
   .developer-copy>h2{margin-top:0}
@@ -139,7 +139,7 @@ footer svg.site-icon,footer svg.site-icon>use{color:#e6c580;stroke:#e6c580}
   }
 }
 @media screen and (max-width:800px){
-  .site-home .developer-layout{grid-template-columns:minmax(0,280px) minmax(0,1fr)}
+  .site-home .developer-layout{grid-template-columns:minmax(0,40%) minmax(0,1fr)}
   main .actions{grid-template-columns:1fr}
   .developer-actions{grid-template-columns:1fr}
 }
