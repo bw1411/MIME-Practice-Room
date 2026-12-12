@@ -11,3 +11,5 @@ Professional learning for adult music educators.
 Developed by Bruce A. Walker, Jr. as part of his Boston University DMA Project Dissertation.
 
 Explore realistic scenarios, consider intervention goals, practice responses, and reflect on professional choices. Follow the workshop facilitator's installation instructions. Use fictional or de-identified scenarios; do not submit identifiable student or colleague information.
+
+The public website is the primary resource for workshop participants.
